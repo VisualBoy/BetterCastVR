@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BetterCast VR</string>
+    <string name="brand_bettercast">BetterCast</string>
+
+    <!-- Bottom navigation -->
+    <string name="tab_connect">Connetti</string>
+    <string name="tab_setup">Guida</string>
+    <string name="tab_settings">Impostazioni</string>
+
+    <!-- Mode toggle -->
+    <string name="mode_receive">Ricevi</string>
+    <string name="mode_send">Invia</string>
+
+    <!-- Connect / waiting -->
+    <string name="waiting_title">Pronto a ricevere</string>
+    <string name="waiting_subtitle">Apri BetterCast sul Mac o PC e seleziona questo dispositivo.</string>
+    <string name="label_address">INDIRIZZO</string>
+    <string name="label_macs_on_network">DISPOSITIVI IN RETE</string>
+    <string name="inviting">Invito in corso…</string>
+
+    <!-- In-stream menu -->
+    <string name="cd_display_options">Opzioni schermo</string>
+    <string name="menu_fit_screen">Adatta schermo</string>
+    <string name="menu_fill_screen">Riempi schermo</string>
+    <string name="menu_touch_mode">Modalità Touch</string>
+    <string name="menu_cursor_mode">Modalità Cursore</string>
+    <string name="menu_hide_nav">Nascondi barra</string>
+    <string name="menu_show_nav">Mostra barra</string>
+    <string name="menu_hide_controls">Nascondi controlli</string>
+    <string name="menu_picture_in_picture">Picture in Picture</string>
+    <string name="action_disconnect">Disconnetti</string>
+    <string name="action_disconnect_desc">Termina lo stream corrente e torna in attesa.</string>
+
+    <!-- Meta Quest 2 / Horizon OS controller controls -->
+    <string name="section_quest">CONTROLLER QUEST 2</string>
+    <string name="quest_enabled">Attiva controlli Quest 2</string>
+    <string name="quest_enabled_desc">Mappa stick analogici e pulsanti Touch durante lo stream.</string>
+    <string name="quest_mode_title">Modalità Controller</string>
+    <string name="quest_mode_desc">Desktop usa lo stick destro per lo scroll. Gamepad emula WASD con il sinistro e muove il mouse con il destro.</string>
+    <string name="quest_mode_desktop">Desktop</string>
+    <string name="quest_mode_gamepad">Gamepad</string>
+    <string name="quest_scroll_speed">Velocità Scroll</string>
+    <string name="quest_scroll_speed_desc">Intensità dello scorrimento continuo con stick destro (60 Hz).</string>
+    <string name="quest_mouse_speed">Velocità Cursore</string>
+    <string name="quest_mouse_speed_desc">Sensibilità del puntatore con stick destro in modalità Gamepad.</string>
+    <string name="quest_deadzone">Deadzone Stick</string>
+    <string name="quest_deadzone_desc">Ignora il leggero drift a riposo degli stick.</string>
+    <string name="quest_invert_scroll_y">Scroll naturale (inverti Y)</string>
+    <string name="quest_invert_scroll_y_desc">Spingi lo stick verso il basso per scorrere giù.</string>
+    <string name="quest_reset_defaults">Ripristina valori</string>
+    <string name="quest_open_keyboard">Tastiera virtuale</string>
+    <string name="quest_drag_active">Trascinamento (Grip)</string>
+    <string name="quest_gamepad_badge">WASD</string>
+    <string name="quest_legend_title">Mappatura Tasti</string>
+    <string name="quest_legend_desktop">Stick DX: Scroll · B/X: Clic Destro · L1/R1: Trascina · Y: Tastiera</string>
+    <string name="quest_legend_gamepad">Stick SX: WASD · Stick DX: Mouse · B/X: Clic Destro · L1/R1: Trascina · Y: Tastiera</string>
+    <string name="quest_close_menu">Chiudi</string>
+</resources>

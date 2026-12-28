@@ -1,0 +1,6 @@
+{
+  "name": "BetterCast VR",
+  "description": "BetterCast Android receiver adapted for Meta Quest 2 Touch controllers in Horizon OS 2D panels, with continuous right-stick scroll, Gamepad WASD mode, Grip drag, and live in-stream tuning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
